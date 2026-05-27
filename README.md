@@ -1,30 +1,12 @@
-# Vite+ Monorepo Starter
-
-A starter for creating a Vite+ monorepo.
-
-## Development
-
-- Check everything is ready:
-
-```bash
-vp run ready
-```
-
-- Run the tests:
-
-```bash
-vp run -r test
-```
-
-- Build the monorepo:
-
-```bash
-vp run -r build
-```
-
-- Run the development server:
-
-```bash
-vp run dev
-```
 # boring
+
+A typescript framework to define software at higher level and generate scafollding with best practices.
+
+This is in WIP.
+
+## Flow
+
+1. Define software at high level with services , modules and features etc
+2. Add infrastures concerns.
+3. Generate the boring boilterplate code with emitters.
+4. Add your business logic implementation
